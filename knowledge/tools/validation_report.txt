@@ -1,0 +1,62 @@
+﻿KB 格式验证报告（validate_kb.ps1）
+时间    : 2026-12-22 20:21:57
+知识库根: C:\Users\Administrator\Documents\Strata\Workspace\knowledge
+说明    : Python 不可用（仅 Microsoft Store 占位符），按任务约定使用 PowerShell 实现。
+
+[检查1] skills/*/SKILL.md 存在且非空
+  PASS  skills/autonomous-verification/SKILL.md 存在且非空（4468 字节）
+  PASS  skills/context-management/SKILL.md 存在且非空（3453 字节）
+  PASS  skills/multi-agent/SKILL.md 存在且非空（4400 字节）
+  PASS  skills/prompt-craft/SKILL.md 存在且非空（3916 字节）
+  PASS  skills/task-planning/SKILL.md 存在且非空（3322 字节）
+  PASS  skills/tool-calling/SKILL.md 存在且非空（3428 字节）
+
+[检查2] frontmatter 含非空 name 与 description
+  PASS  skills/autonomous-verification/SKILL.md frontmatter 含非空 name 与 description
+  PASS  skills/context-management/SKILL.md frontmatter 含非空 name 与 description
+  PASS  skills/multi-agent/SKILL.md frontmatter 含非空 name 与 description
+  PASS  skills/prompt-craft/SKILL.md frontmatter 含非空 name 与 description
+  PASS  skills/task-planning/SKILL.md frontmatter 含非空 name 与 description
+  PASS  skills/tool-calling/SKILL.md frontmatter 含非空 name 与 description
+
+[检查3] frontmatter name 与文件夹名一致
+  PASS  skills/autonomous-verification/SKILL.md name 与文件夹名一致（autonomous-verification）
+  PASS  skills/context-management/SKILL.md name 与文件夹名一致（context-management）
+  PASS  skills/multi-agent/SKILL.md name 与文件夹名一致（multi-agent）
+  PASS  skills/prompt-craft/SKILL.md name 与文件夹名一致（prompt-craft）
+  PASS  skills/task-planning/SKILL.md name 与文件夹名一致（task-planning）
+  PASS  skills/tool-calling/SKILL.md name 与文件夹名一致（tool-calling）
+
+[检查4] SKILL.md 正文包含必备章节
+  PASS  skills/autonomous-verification/SKILL.md 包含全部必备章节（何时使用、核心规则、检查清单、反模式、原始出处）
+  PASS  skills/context-management/SKILL.md 包含全部必备章节（何时使用、核心规则、检查清单、反模式、原始出处）
+  PASS  skills/multi-agent/SKILL.md 包含全部必备章节（何时使用、核心规则、检查清单、反模式、原始出处）
+  PASS  skills/prompt-craft/SKILL.md 包含全部必备章节（何时使用、核心规则、检查清单、反模式、原始出处）
+  PASS  skills/task-planning/SKILL.md 包含全部必备章节（何时使用、核心规则、检查清单、反模式、原始出处）
+  PASS  skills/tool-calling/SKILL.md 包含全部必备章节（何时使用、核心规则、检查清单、反模式、原始出处）
+
+[检查5] 01_WORK_RULES.md 含 §0–§8
+  PASS  01_WORK_RULES.md 含 §0 到 §8 全部章节
+
+[检查6] 00_INDEX.md 文件地图无死链
+  PASS  地图条目 00_INDEX.md 存在
+  PASS  地图条目 01_WORK_RULES.md 存在
+  PASS  地图条目 02_SOURCES.md 存在
+  PASS  地图条目 VERIFICATION_LOG.md 存在
+  PASS  地图条目 tools/validate_kb.ps1 存在
+  PASS  地图条目 skills/task-planning/SKILL.md 存在
+  PASS  地图条目 skills/context-management/SKILL.md 存在
+  PASS  地图条目 skills/prompt-craft/SKILL.md 存在
+  PASS  地图条目 skills/tool-calling/SKILL.md 存在
+  PASS  地图条目 skills/multi-agent/SKILL.md 存在
+  PASS  地图条目 skills/autonomous-verification/SKILL.md 存在
+
+================= 汇总 =================
+  检查1 skills/*/SKILL.md 存在且非空: PASS  （通过 6 / 失败 0）
+  检查2 frontmatter 含非空 name 与 description: PASS  （通过 6 / 失败 0）
+  检查3 frontmatter name 与文件夹名一致: PASS  （通过 6 / 失败 0）
+  检查4 SKILL.md 正文包含必备章节: PASS  （通过 6 / 失败 0）
+  检查5 01_WORK_RULES.md 含 §0–§8: PASS  （通过 1 / 失败 0）
+  检查6 00_INDEX.md 文件地图无死链: PASS  （通过 11 / 失败 0）
+  合计: 36 项通过 / 0 项失败
+  结论: 全部通过
